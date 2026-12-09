@@ -47,5 +47,8 @@
     "rollup": "^4.70.0",
     "rollup-plugin-peer-deps-external": "^2.2.4"
   },
+  "resolutions": {
+    "tar": "^8.0.0"
+  },
   "packageManager": "yarn@4.19.0"
 }
