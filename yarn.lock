@@ -5,19 +5,19 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@azure/msal-browser@npm:^4.30.0":
-  version: 4.30.0
-  resolution: "@azure/msal-browser@npm:4.30.0"
+"@azure/msal-browser@npm:^5.31.2":
+  version: 5.31.2
+  resolution: "@azure/msal-browser@npm:5.31.2"
   dependencies:
-    "@azure/msal-common": "npm:15.17.0"
-  checksum: 10c0/dd9af85a5a462eb3a737feffbe75539d41ad1147be130df49ebb0c560b55b0467d645c2f296140eec5254d797657625a8f4e37c96383518fc27cf733de30ee6f
+    "@azure/msal-common": "npm:16.18.0"
+  checksum: 10c0/889cb517943cea2b07203d1b2b7ee2731d449bee037680c9eb7ce24b9938304727837359b637bbc318015ec314fe70c2b9a8ca400549c58d31d7d91b2611330f
   languageName: node
   linkType: hard
 
-"@azure/msal-common@npm:15.17.0":
-  version: 15.17.0
-  resolution: "@azure/msal-common@npm:15.17.0"
-  checksum: 10c0/9a9b077fd9f2b2275e489652f0f768ebd89b38364ac365f52b2c49fd1f85bbf2bcfccace7fcf4b887b8a751cfc5084302c390130b058d2399300c42ebcfc14b0
+"@azure/msal-common@npm:16.18.0":
+  version: 16.18.0
+  resolution: "@azure/msal-common@npm:16.18.0"
+  checksum: 10c0/fecd7e332b5c1368b799d788901682befd0304a301bf0cb73e8f087b2385057aef07751e8406de1728c94b5892af877326d77a51f49b67bb21f1550a100202b3
   languageName: node
   linkType: hard
 
@@ -1236,7 +1236,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@cosmotech/azure@workspace:."
   dependencies:
-    "@azure/msal-browser": "npm:^4.30.0"
+    "@azure/msal-browser": "npm:^5.31.2"
     "@babel/core": "npm:^7.29.17"
     "@babel/preset-env": "npm:^7.29.17"
     "@babel/preset-react": "npm:^7.29.17"
