@@ -1185,7 +1185,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/traverse@npm:^7.28.0, @babel/traverse@npm:^7.29.17":
+"@babel/traverse@npm:^7.29.17":
   version: 7.29.17
   resolution: "@babel/traverse@npm:7.29.17"
   dependencies:
@@ -1245,7 +1245,7 @@ __metadata:
     "@rollup/plugin-babel": "npm:^7.2.0"
     "@rollup/plugin-commonjs": "npm:^29.1.0"
     "@rollup/plugin-node-resolve": "npm:^16.0.3"
-    "@trivago/prettier-plugin-sort-imports": "npm:^6.0.3"
+    "@trivago/prettier-plugin-sort-imports": "npm:^7.0.0"
     eslint: "npm:^10.16.0"
     eslint-config-prettier: "npm:^10.1.9"
     eslint-plugin-import: "npm:^2.32.0"
@@ -1773,23 +1773,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trivago/prettier-plugin-sort-imports@npm:^6.0.3":
-  version: 6.0.3
-  resolution: "@trivago/prettier-plugin-sort-imports@npm:6.0.3"
+"@trivago/prettier-plugin-sort-imports@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "@trivago/prettier-plugin-sort-imports@npm:7.0.0"
   dependencies:
     "@babel/generator": "npm:^7.28.0"
     "@babel/parser": "npm:^7.28.0"
-    "@babel/traverse": "npm:^7.28.0"
     "@babel/types": "npm:^7.28.0"
     javascript-natural-sort: "npm:^0.7.1"
-    lodash-es: "npm:^4.18.1"
     minimatch: "npm:^11.0.8"
     parse-imports-exports: "npm:^0.2.4"
   peerDependencies:
     "@vue/compiler-sfc": 3.x
-    prettier: 2.x - 3.x
+    prettier: 3.x
     prettier-plugin-ember-template-tag: ">= 2.0.0"
-    prettier-plugin-svelte: 3.x
+    prettier-plugin-svelte: 3.x || 4.x
     svelte: 4.x || 5.x
   peerDependenciesMeta:
     "@vue/compiler-sfc":
@@ -1800,7 +1798,7 @@ __metadata:
       optional: true
     svelte:
       optional: true
-  checksum: 10c0/35fc4fa6dfc65ac39a10d652a71f07e715a5036c4d7068520cdcfe15e78690817b4642a323d3ff2972b1e3f7ff6e3cb72f3b2052d409ac70a858a1ce89f77697
+  checksum: 10c0/6928519808311cda5fd2f69713fea0f97a3be006fca9d20f62a68845ea5627f5edea92cfa71ebc6c535c3a5cbfda24710bc110d4f42efa7f2784f7555330f9dd
   languageName: node
   linkType: hard
 
@@ -3771,13 +3769,6 @@ __metadata:
   dependencies:
     p-locate: "npm:^6.0.0"
   checksum: 10c0/4c837878b6d1b8557c5d1c624d11d6721d77f4627c14bd84182c85cbb9ec8fc01b5b5f089e21fab17b30fc5ecc14216a3d31f754dfcc5299f1fe9f4c83482fee
-  languageName: node
-  linkType: hard
-
-"lodash-es@npm:^4.18.1":
-  version: 4.18.1
-  resolution: "lodash-es@npm:4.18.1"
-  checksum: 10c0/35d4dcf87ef07f8d090f409447575800108057e360b445f590d0d25d09e3d1e33a163d2fc100d4d072b0f901d5e2fc533cd7c4bfd8eeb38a06abec693823c8b8
   languageName: node
   linkType: hard
 
